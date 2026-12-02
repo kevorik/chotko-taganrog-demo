@@ -103,3 +103,5 @@ body.barber,body.family{--display:'Manrope',Arial,sans-serif}
 
 @media(min-width:901px){.hero-visual{height:640px;align-self:center}.hero-main-photo{min-height:0}}
 @media(min-width:641px) and (max-width:900px){.hero-visual{height:530px;align-self:center}.hero-main-photo{min-height:0}}
+
+.map-preview{background:var(--surface)}.map-fallback .map-load{font-size:13px;border-radius:0;padding:0 0 3px}.map-fallback{gap:16px}

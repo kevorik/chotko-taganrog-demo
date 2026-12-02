@@ -81,4 +81,6 @@
  // A single editorial reveal for the studio photographs, instead of moving every section.
  if('IntersectionObserver' in window){const studioObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){animate($('.studio-main'),[{opacity:0,transform:'translateY(26px)'},{opacity:1,transform:'translateY(0)'}],{duration:850});animate($('.studio-detail'),[{opacity:0,transform:'translateY(32px) rotate(3deg)'},{opacity:1,transform:'translateY(0) rotate(0)'}],{duration:800,delay:130});studioObserver.unobserve(entry.target);}}},{threshold:.18});studioObserver.observe($('.studio-images'));}
  $$('.faq-list details').forEach(item=>item.addEventListener('toggle',()=>{if(item.open)animate(item.querySelector('p'),[{opacity:0,transform:'translateY(-5px)'},{opacity:1,transform:'translateY(0)'}],{duration:250});}));
+const mapButton=$('.map-load'),mapFrame=$('.map-preview iframe');
+ if(mapButton&&mapFrame){mapButton.hidden=false;mapButton.addEventListener('click',()=>{mapFrame.src=mapFrame.dataset.src;mapFrame.hidden=false;mapButton.hidden=true;});}
 })();
